@@ -1,5 +1,5 @@
 //js for offline support of the website
-const CACHE_NAME = "css-guide-v4";
+const CACHE_NAME = "css-guide-v5";
 
 const FILES_TO_CACHE = [
     "./",
@@ -11,7 +11,11 @@ const FILES_TO_CACHE = [
     "./script.js",
     "./darkandlighttheme.js",
     "./offlineindicator.js",
-    "./xHproblem1.html"
+    "./xHProblem1.html",
+    "./xHProblem2.html",
+    "./XHProblem3.html",
+    "./XHProblem4.html",
+    "./zNProblem1.html"
 ];
 
 // Install and save important files of the web
